@@ -49,7 +49,7 @@ class Talk(TypedDict):
     affiliation: str
     date: str
     time: str
-    abstract: str
+    abstract: NotRequired[str]
     photo: str
     details: list[str]
     homepage: str

@@ -1,5 +1,19 @@
 [
   {
+    "title": "AI Infrastructure: From Digital Token Factories to Physical Embodied Intelligence",
+    "speaker": "Yu Wang",
+    "role": "Professor",
+    "affiliation": "Tsinghua University",
+    "date": "2026-12-18",
+    "time": "16:00–17:30",
+    "photo": "assets/img/talks/yu_wang.png",
+    "details": [
+      "Westlake AI Forum · Language: Chinese",
+      "Host: Huan Wang, Assistant Professor, School of Engineering, Westlake University"
+    ],
+    "homepage": "https://web.ee.tsinghua.edu.cn/wangyu/"
+  },
+  {
     "title": "On the Transfer and Development of Embodied Intelligent Systems",
     "speaker": "Xilin Chen",
     "role": "Professor",
