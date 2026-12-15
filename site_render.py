@@ -380,7 +380,9 @@ class SiteRenderer:
 
     def _talks_page(self) -> str:
         blocks = [_heading("Talks", "Invited talks and seminars at Westlake ENCODE Lab.")]
-        for talk in sorted(self._content.talks, key=lambda item: item["date"], reverse=True):
+        talks = sorted(self._content.talks, key=lambda item: item["date"], reverse=True)
+        for index, talk in enumerate(talks):
+            latest = '<strong class="talk-latest">Latest</strong>' if index == 0 else ""
             anchor = _slug(talk["title"])
             day = date.fromisoformat(talk["date"])
             display_date = f"{day:%B} {day.day}, {day.year}"
@@ -390,7 +392,7 @@ class SiteRenderer:
             speaker = _link(talk["homepage"], talk["speaker"])
             blocks.append(
                 f'<article class="talk" id="{anchor}">'
-                f'<p class="talk-date"><time datetime="{day}">{display_date}</time>'
+                f'<p class="talk-date">{latest}<time datetime="{day}">{display_date}</time>'
                 f'<span>{escape(talk["time"])}</span></p><h2>{escape(talk["title"])}</h2>'
                 f'<div class="talk-speaker"><strong>{speaker}</strong><span>{escape(talk["role"])}</span>'
                 f'<p>{escape(talk["affiliation"])}</p></div>'

@@ -874,6 +874,14 @@ input::placeholder {
   font-size: 0.9rem;
   font-variant-numeric: tabular-nums;
 }
+.talk-latest {
+  padding: 0.1em 0.65em;
+  border-radius: 1em;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
 .talk-date time {
   color: var(--accent);
   font-weight: 600;
