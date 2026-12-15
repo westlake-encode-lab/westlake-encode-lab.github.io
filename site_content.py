@@ -49,7 +49,7 @@ class Talk(TypedDict):
     affiliation: str
     date: str
     time: str
-    abstract: NotRequired[str]
+    abstract: str
     photo: str
     details: list[str]
     homepage: str
@@ -173,6 +173,11 @@ def _load_authors(path: Path) -> dict[str, str]:
     return value
 
 def _validate_content(content: SiteContent) -> None:
+    for talk in content.talks:
+        abstract = talk.get("abstract")
+        if not isinstance(abstract, str) or not abstract.strip():
+            raise ValueError(f"Talk {talk['title']}: a nonempty abstract is required")
+
     for paper in content.papers:
         if not paper.get("booktitle") and not paper.get("journal"):
             raise ValueError(f"Paper {paper['id']}: a booktitle or journal is required")

@@ -6,10 +6,12 @@
     "affiliation": "Tsinghua University",
     "date": "2026-12-18",
     "time": "16:00–17:30",
+    "abstract": "As large models and AI agents become more widely used, training and inference place growing demands on computing, storage, and communication. How can we train large models more efficiently while reducing the cost, energy consumption, and latency of generating each token? This talk will present our team’s work on hardware and software co-design for training and inference, including cross-domain scheduling of heterogeneous computing resources, a hybrid architecture with three-stage PDD disaggregation across heterogeneous hardware, and agents that iteratively improve computational kernels. We will also introduce our simulator for AI supernodes, which jointly models computation, memory access, and communication between chips to guide the design of future computing clusters. Moving from token generation in the digital world to perception, decision-making, and action in the physical world, we will examine how embodied intelligence changes the requirements for training and deployment. We will present our infrastructure for simulation, real-world data collection, reinforcement learning, coordinated execution in the cloud and at the edge, and inference on robots. The talk will close with a look at how advances in models and hardware, along with new applications such as space-based computing, may shape the next generation of AI infrastructure.",
     "photo": "assets/img/talks/yu_wang.png",
     "details": [
-      "Westlake AI Forum · Language: Chinese",
-      "Host: Huan Wang, Assistant Professor, School of Engineering, Westlake University"
+      "E10-306, Yungu Campus",
+      "Host: Huan Wang, Assistant Professor, School of Engineering, Westlake University",
+      "Westlake AI Forum (14th) · Language: Chinese"
     ],
     "homepage": "https://web.ee.tsinghua.edu.cn/wangyu/"
   },

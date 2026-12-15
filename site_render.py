@@ -388,7 +388,6 @@ class SiteRenderer:
             self._add_search_record("Talks", talk["title"], f"talks/index.html#{anchor}", keywords)
             details = "".join(f"<li>{escape(detail)}</li>" for detail in talk["details"])
             speaker = _link(talk["homepage"], talk["speaker"])
-            abstract = f'<p class="talk-abstract">{escape(talk["abstract"])}</p>' if talk.get("abstract") else ""
             blocks.append(
                 f'<article class="talk" id="{anchor}">'
                 f'<p class="talk-date"><time datetime="{day}">{display_date}</time>'
@@ -398,7 +397,7 @@ class SiteRenderer:
                 f'<ul class="talk-details">{details}</ul>'
                 f'<div class="portrait"><img loading="lazy" src="@/{escape(talk["photo"])}" '
                 'alt="" width="128" height="160"></div>'
-                f'{abstract}</article>'
+                f'<p class="talk-abstract">{escape(talk["abstract"])}</p></article>'
             )
         return "".join(blocks)
 
